@@ -1,0 +1,16 @@
+fish/.config/fish/fish_variables
+fish/.config/fish/fish_variables.old
+fish/.config/fish/fishd.*
+fish/.config/fish/functions/fisher.fish
+fish/.config/fish/functions/nvm.fish
+fish/.config/fish/functions/_nvm_list.fish
+fish/.config/fish/functions/_nvm_version_activate.fish
+fish/.config/fish/functions/_nvm_version_deactivate.fish
+fish/.config/fish/functions/_nvm_index_update.fish
+fish/.config/fish/completions/
+fish/.config/fish/conf.d/nvm.fish
+fish/.config/fish/conf.d/rustup.fish
+*.bak
+*.swp
+*~
+.DS_Store

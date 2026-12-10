@@ -1,0 +1,11 @@
+nodejs
+npm
+openjdk-21-jdk
+maven
+docker.io
+kitty
+jq
+ripgrep
+fd-find
+fzf
+bat
